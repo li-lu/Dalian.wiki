@@ -6,5 +6,6 @@
 1. MoSCoW - Must have, Should have, Could have, Won't have
 1. Overengineering
 1. Worse is better - There is a point where less functionality("worse") is a preferable option ("better") in term of practicality and usability. 
+# 1. 
 
 
